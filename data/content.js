@@ -39,7 +39,7 @@ window.CONTENT = {
       },
     ],
     // CV Summary sentence (cv.html), kept separate from the homepage About text
-    cvSummary: "My research focuses on machine learning for computer vision, the bio domain, and on-device inference. In my master's program, I aim to study model compression and optimization, how training data affects model performance, and reinforcement learning.",
+    cvSummary: "Undergraduate researcher who came to bio and medical AI from electronic engineering and a love of building things in code. I enjoy learning unfamiliar fields and connecting them with AI, and I care about validating ideas rigorously, since results in this field can affect human lives. I aim to study effective model architectures and how data shapes model behavior.",
     location: { en: "Seoul, Korea", ko: "대한민국 서울" },
     links: {
       email: "lucidus814@gmail.com",
