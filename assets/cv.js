@@ -41,11 +41,16 @@
       "</header>";
   }
 
-  /* Summary: the one-line research statement + the master's direction paragraph */
+  /* Summary: profile.cvSummary if set; otherwise the one-line research statement + the last About paragraph */
   function summary() {
     var p = C.profile;
-    var about = Array.isArray(p.about) ? p.about : [p.about];
-    var text = [t(p.title), t(about[about.length - 1])].filter(Boolean).join(" ");
+    var text;
+    if (p.cvSummary) {
+      text = t(p.cvSummary);
+    } else {
+      var about = Array.isArray(p.about) ? p.about : [p.about];
+      text = [t(p.title), t(about[about.length - 1])].filter(Boolean).join(" ");
+    }
     return section("Summary", '<p class="summary">' + esc(text) + "</p>");
   }
 

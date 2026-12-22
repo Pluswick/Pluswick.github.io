@@ -27,17 +27,23 @@ window.CONTENT = {
         { name: { en: "Human-Centered AI Engineering", ko: "휴먼AI공학전공" }, note: { en: "2nd major", ko: "2전공" } },
       ],
     },
-    // Each item is one paragraph
+    // Each item is one paragraph (homepage About section only)
     about: [
       {
-        en: "I'm a final-year undergraduate at Sangmyung University, double-majoring in Electronic Engineering and Human-Centered AI Engineering. My work spans computer vision for general and medical imaging, AI for the bio domain, and on-device AI on embedded systems such as NPUs. As the lead researcher on industry and institute-funded projects, I have covered everything from model design to NPU deployment, and turned two of them into first-author journal manuscripts.",
-        ko: "상명대학교 융합전자공학전공(1전공)과 휴먼AI공학전공(2전공) 졸업 예정자입니다. 일반·의료 영상을 다루는 컴퓨터 비전, 바이오 분야를 위한 AI, NPU와 같은 임베디드 시스템의 온디바이스 AI를 연구해 왔습니다. 기업·연구기관 과제의 실무 책임을 맡아 모델 설계부터 NPU 배포까지 다뤘고, 그중 두 프로젝트를 1저자 저널 논문 작성으로 이어갔습니다.",
+        en: "I first encountered coding after entering the Department of Electronic Engineering. Watching a few lines of text I had written come alive as a working program was captivating, and embedded systems, where that appeal shows most clearly, naturally became my first career path. As my interest expanded to AI, I began working as an undergraduate researcher at a professor's suggestion, and there I met bio AI.",
+        ko: "전자공학과에 진학해 처음 코딩을 접했습니다. 직접 쓴 몇 줄의 텍스트가 하나의 프로그램이 되어 움직이는 것이 무척 매력적이었고, 그 매력이 가장 잘 드러나는 임베디드 분야를 자연스럽게 첫 진로로 삼았습니다. AI에도 관심을 넓혀 가던 중 교수님의 제안으로 학부연구생 생활을 시작했고, 그곳에서 바이오 AI를 만났습니다.",
       },
       {
-        en: "In my master's program, I aim to study model compression and optimization, how training data affects model performance, and reinforcement learning.",
-        ko: "석사 과정에서는 모델 구조 경량화 및 최적화, 학습 데이터가 모델 성능에 미치는 영향, 그리고 강화학습을 연구하고자 합니다.",
+        en: "It was new and exciting that I, who had learned to code by building a calculator, could now predict biological and chemical phenomena, and that the results could even affect human lives. In the Kp project, which predicts how drugs distribute into tissues, I learned an unfamiliar field and broadened my research by communicating with external collaborators. Then, in Bifusion, I combined the AI knowledge I had built with medical and biological knowledge, and became deeply absorbed in working with human data and seeing the results with my own eyes.",
+        ko: "계산기를 만들며 코딩을 배우던 제가 이제는 생물과 화학의 현상을 예측하고, 그 결과가 사람의 생명에까지 영향을 미칠 수 있다는 점이 새롭고 흥미로웠습니다. 약물이 조직에 분포하는 정도를 예측하는 Kp 연구에서는 낯선 분야를 익히고 외부 연구진과 소통하며 연구의 폭을 넓혔습니다. 이어 Bifusion에서는 그동안 쌓은 AI 지식을 의료·바이오 지식과 결합했고, 사람의 데이터를 다루며 결과를 눈으로 확인하는 과정에 깊이 몰입했습니다.",
+      },
+      {
+        en: "Through these experiences, I also realized that research dealing with life demands as much seriousness and responsibility as curiosity. Under in-depth guidance, I want to rigorously validate my ideas with better data and study effective model architectures and how data shapes model behavior. Ultimately, my goal is to become a scientist whose models contribute to the advancement of life and humanity.",
+        ko: "이런 경험을 거치며, 생명을 다루는 연구에는 흥미만큼 진지함과 책임감이 필요하다는 것도 느꼈습니다. 그래서 깊이 있는 지도 아래, 더 좋은 데이터로 제 아이디어를 엄밀하게 검증하고, 효과적인 모델 구조와 데이터가 모델에 미치는 영향을 깊이 연구하고자 합니다. 나아가 제가 만든 모델이 생명과 인류의 발전에 기여하는 과학자가 되는 것이 목표입니다.",
       },
     ],
+    // CV Summary sentence (cv.html), kept separate from the homepage About text
+    cvSummary: "My research focuses on machine learning for computer vision, the bio domain, and on-device inference. In my master's program, I aim to study model compression and optimization, how training data affects model performance, and reinforcement learning.",
     location: { en: "Seoul, Korea", ko: "대한민국 서울" },
     links: {
       email: "lucidus814@gmail.com",
