@@ -330,6 +330,7 @@ window.CONTENT = {
       icon: "globe",
       title: { en: "Languages", ko: "어학" },
       items: [
+        { en: "TOEIC Listening & Reading 890 (2026.12)", ko: "토익 L&R 890점 (2026.12)" },
         { en: "TOEIC Speaking IH (150), valid until 2028.07", ko: "토익 스피킹 IH (150점), 유효기간 ~2028.07" },
       ],
     },
