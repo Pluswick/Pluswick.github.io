@@ -26,6 +26,7 @@
     role: { en: "Role", ko: "역할" },
     outcome: { en: "Outcome", ko: "성과" },
     results: { en: "Results", ko: "결과" },
+    dataset: { en: "Dataset", ko: "데이터셋" },
     status: {
       review: { en: "Under review", ko: "심사 중" },
       published: { en: "Published", ko: "게재" },
@@ -137,7 +138,11 @@
       var tags = '<span class="tag strong">' + esc(UI.author(p.position, p.equal)) + "</span>" +
         (p.index ? '<span class="tag">' + esc(p.index) + (p.quartile ? " · " + esc(p.quartile) : "") + "</span>" : "") +
         '<span class="tag ' + esc(st) + '">' + T(UI.status[st]) + "</span>" +
-        (p.link ? '<span class="links"><a href="' + esc(p.link) + '" target="_blank" rel="noopener">[' + T(p.linkLabel || "Link") + "]</a></span>" : "");
+        (p.link || p.dataset ? '<span class="links">' +
+          (p.link ? '<a href="' + esc(p.link) + '" target="_blank" rel="noopener">[' + T(p.linkLabel || "Link") + "]</a>" : "") +
+          (p.link && p.dataset ? " " : "") +
+          (p.dataset ? '<a href="' + esc(p.dataset) + '" target="_blank" rel="noopener">[' + T(UI.dataset) + "]</a>" : "") +
+          "</span>" : "");
       return '<li class="' + (p.thumb ? "" : "no-thumb") + '">' + thumb(p.thumb, p.title) +
         "<div>" + title + '<p class="it-meta"><em>' + T(p.venue) + "</em>" + (p.year && t(p.venue).indexOf(t(p.year)) < 0 ? ", " + T(p.year) : "") + "</p>" +
         (p.results ? '<p class="it-out"><b>' + T(UI.results) + ".</b> " + T(p.results) + "</p>" : "") +

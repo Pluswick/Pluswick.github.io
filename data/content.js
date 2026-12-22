@@ -60,6 +60,7 @@ window.CONTENT = {
       cvVenue: "Journal of Chemical Information and Modeling (JCIM)",
       index: "SCIE", quartile: "Q1",
       thumb: "images/pub-kp-toc.png",
+      dataset: "https://doi.org/10.5281/zenodo.22671239", // Zenodo (all versions)
       domains: ["bio"],
       status: "review",
       year: "2026",
@@ -79,6 +80,7 @@ window.CONTENT = {
       },
       link: "https://www.researchsquare.com/article/rs-10915713/v1",
       linkLabel: { en: "Preprint", ko: "프리프린트" },
+      dataset: "https://doi.org/10.5281/zenodo.22245340", // Zenodo (all versions)
       domains: ["bio"],
       status: "review",
       year: "2026",
@@ -99,6 +101,25 @@ window.CONTENT = {
       thumb: "images/pub-iris.png",
       status: "published",
       year: "2025",
+    },
+  ],
+
+  /* ── Datasets (CV) ───────────────────────────────────────── */
+  // Creators, title and year as recorded on Zenodo; DOI is the all-versions (concept) DOI
+  datasets: [
+    {
+      creators: ["Kim, Seonghan", "Cho, Hyunseo", "Jeong, Hyeon-Cheol", "Jeong, Moonkyu", "Ko, Kyong-Cheol", "Lee, Kyeong-Ryoon", "Jeong, Daesik"],
+      title: "RatKpContext Benchmark (RKpC Benchmark): A Curated Rat Tissue-to-Plasma Partition Coefficient Dataset with Aggregate Evaluation Outputs and Reproducibility Metadata for Tissue-Context-Aware Kp Prediction",
+      repository: "Zenodo",
+      doi: "10.5281/zenodo.22671239",
+      year: "2026",
+    },
+    {
+      creators: ["Kim, Seonghan"],
+      title: "ECOTOX-external set and species coverage table for a study of species representation in aquatic acute-toxicity prediction",
+      repository: "Zenodo",
+      doi: "10.5281/zenodo.22245340",
+      year: "2026",
     },
   ],
 

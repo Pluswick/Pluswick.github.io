@@ -96,6 +96,22 @@
     return section("Publications", body, "* equal contribution");
   }
 
+  /* Datasets: "Creators. Title. Repository. DOI. Year." (names as recorded on Zenodo) */
+  var ME_REC = /^kim,\s*seong\s*han$/i;
+  function datasets() {
+    var D = C.datasets || [];
+    if (!D.length) return "";
+    var items = D.map(function (d) {
+      var who = (d.creators || []).map(function (n) {
+        return ME_REC.test(n.trim()) ? '<span class="me">' + esc(n) + "</span>" : esc(n);
+      }).join("; ");
+      var url = "https://doi.org/" + d.doi;
+      return "<li>" + who + ". " + '<span class="ptitle">' + esc(d.title) + "</span>. " +
+        esc(d.repository || "Zenodo") + ". " + '<a href="' + esc(url) + '">' + esc(url) + "</a>. " + esc(d.year) + ".</li>";
+    }).join("");
+    return section("Datasets", '<ol class="pubs">' + items + "</ol>");
+  }
+
   function experience() {
     var items = C.experience.map(function (e) {
       return '<div class="entry">' +
@@ -158,6 +174,6 @@
   }
 
   document.getElementById("cv").innerHTML =
-    header() + summary() + education() + publications() + experience() + projects() + grants() + honors() + activities() + additional() +
+    header() + summary() + education() + publications() + datasets() + experience() + projects() + grants() + honors() + activities() + additional() +
     '<p class="foot">' + T(C.footer && C.footer.updated) + " · " + HOMEPAGE.replace("https://", "") + "</p>";
 })();
