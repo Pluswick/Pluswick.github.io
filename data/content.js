@@ -51,7 +51,7 @@ window.CONTENT = {
   /* ── Publications ────────────────────────────────────────── */
   publications: [
     {
-      title: "Dissecting Tissue-Context Effects in Graph Neural Networks for Rat Kp Prediction: Additive Shifts, Fusion Position, and Extrapolation",
+      title: "Drug Distribution Across Rat Tissues: Additivity, Fusion Position, and Extrapolation in GNN-Based Kp Prediction",
       // "*" marks equal contribution; your own name is highlighted automatically in the CV
       authors: ["Seonghan Kim*", "Hyunseo Cho*", "Hyeoncheol Jeong*", "Moonkyu Jeong", "Kyongcheol Ko", "Kyeongryoon Lee", "Daesik Jeong"],
       position: 1, equal: true,
