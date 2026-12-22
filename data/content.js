@@ -229,7 +229,7 @@ window.CONTENT = {
     },
     {
       title: { en: "Tissue-specific Kp Prediction Model", ko: "조직별 Kp값 예측모델 개발" },
-      org: { en: "Korea Research Institute of Bioscience and Biotechnology (KRIBB)", ko: "한국생명공학연구원" },
+      org: { en: "Preclinical Center (KPEC), Korea Research Institute of Bioscience and Biotechnology (KRIBB)", ko: "한국생명공학연구원(KRIBB) 전임상센터(KPEC)" },
       period: "2025.05 – 2025.10",
       image: "images/kp.png",
       imageAlt: { en: "Study design: inputs, context fusion position, and evaluation", ko: "연구 설계: 입력, 조직 정보 결합 위치, 평가 체계" },
@@ -322,6 +322,7 @@ window.CONTENT = {
       icon: "users",
       title: { en: "Activities", ko: "교내외활동" },
       items: [
+        { en: "Presenter for Sangmyung University, 4th AI Digital Bio Virtual Cell Strategy Workshop (2026.11)", ko: "제4회 AI 디지털바이오 가상세포 전략 워크숍 발표, 상명대학교 참여진 대표 (2026.11)" },
         { en: "Student Council President, Intelligent IoT Convergence / Electronic Engineering (2025)", ko: "지능-IoT융합전공/융합전자공학전공 학생회장 (2025)" },
         { en: "Student Council Vice President (2024.09 – 2024.12)", ko: "부학회장 (2024.09 – 2024.12)" },
         { en: "Hackathon Instructor, Sangmyung Univ. Affiliated Girls' High School (2024.08)", ko: "상명대부속여고 해커톤 교육강사 (2024.08)" },
