@@ -109,6 +109,7 @@ window.CONTENT = {
   datasets: [
     {
       creators: ["Kim, Seonghan", "Cho, Hyunseo", "Jeong, Hyeon-Cheol", "Jeong, Moonkyu", "Ko, Kyong-Cheol", "Lee, Kyeong-Ryoon", "Jeong, Daesik"],
+      cvCreators: ["Kim, Seonghan", "et al."], // shortened in the CV only to keep it on two pages
       title: "RatKpContext Benchmark (RKpC Benchmark): A Curated Rat Tissue-to-Plasma Partition Coefficient Dataset with Aggregate Evaluation Outputs and Reproducibility Metadata for Tissue-Context-Aware Kp Prediction",
       repository: "Zenodo",
       doi: "10.5281/zenodo.22671239",
