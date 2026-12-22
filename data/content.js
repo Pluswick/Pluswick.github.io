@@ -13,10 +13,6 @@ window.CONTENT = {
     photo: "images/profile.jpg",
     initials: "SK",
     kicker: { en: "AI Researcher", ko: "AI 연구자" },
-    title: {
-      en: "My research focuses on machine learning for computer vision, the bio domain, and on-device inference.",
-      ko: "컴퓨터 비전, 바이오 분야, 온디바이스 추론을 위한 기계학습을 연구하고 있습니다.",
-    },
     education: {
       school: { en: "Sangmyung University", ko: "상명대학교" },
       degree: { en: "B.S. candidate", ko: "학사 졸업 예정" },
