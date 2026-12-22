@@ -174,6 +174,6 @@
   }
 
   document.getElementById("cv").innerHTML =
-    header() + summary() + education() + publications() + datasets() + experience() + projects() + grants() + honors() + activities() + additional() +
+    header() + summary() + education() + additional() + publications() + datasets() + experience() + projects() + grants() + honors() + activities() +
     '<p class="foot">' + T(C.footer && C.footer.updated) + " · " + HOMEPAGE.replace("https://", "") + "</p>";
 })();
