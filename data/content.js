@@ -346,5 +346,5 @@ window.CONTENT = {
     },
   ],
 
-  footer: { updated: { en: "Last updated Nov 2026", ko: "최종 수정 2026.11" } },
+  footer: { updated: { en: "Last updated Dec 2026", ko: "최종 수정 2026.12" } },
 };
